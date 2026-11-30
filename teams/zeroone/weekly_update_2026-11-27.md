@@ -3,7 +3,7 @@
 ## Accountability
 
 - Build. We turned on Google and Discord sign-in on November 26. Posting a call now opens it in its room. We also added a group-chat example to the homepage so visitors can see how a call starts before they sign up.
-- Grow. The Game Night ad ended on November 21 with 204 link clicks, 4,181 impressions, and $99.78 spent. With no GA4-attributed signups after excluding our test registration, we shifted the demand strategy toward improving the homepage and signup flow before spending on another ad.
+- Grow. The Game Night ad ended on November 21 with 204 link clicks, 4,181 impressions, and $99.78 spent; GA4 recorded 1 `sign_up`, from our prelaunch test registration. We shifted the demand strategy toward improving the homepage and signup flow before spending on another ad.
 - Analyze. Google Analytics recorded 201 campaign visits, including team test visits, and zero attributed signups after we excluded our test signup. During the run, it counted only password registrations. We now track new Google and Discord registrations too. At our November 29 follow-up, CallIt had 25 registered accounts.
 - Research. We checked the sign-in buttons on phone and desktop layouts and checked that invitation links keep their destination. We still need to watch new users complete the flow on their own phones.
 
