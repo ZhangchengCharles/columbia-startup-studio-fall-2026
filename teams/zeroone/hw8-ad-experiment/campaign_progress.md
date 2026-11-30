@@ -8,10 +8,13 @@ The Game Night Instagram Reels campaign ended on November 21. Its lifetime budge
 | --- | ---: |
 | Impressions | 4,181 |
 | Link clicks | 204 |
+| GA4 `sign_up` events, including the prelaunch test | 1 |
 | GA4-attributed signups, excluding the prelaunch test | 0 |
 | Amount spent | $99.78 |
 
-GA4 recorded one signup on November 14, identified as the prelaunch test, and none on November 15 to 21. The test signup is excluded from paid results. During this run, GA4 counted password signups only. Google and Discord signup tracking was added on November 26, and the in-app invitation signup sheet was not counted.
+GA4 recorded 201 sessions and 28 engaged sessions (13.93%) for `paid_redesign_nov2026` from `instagram / paid_social`. The only `sign_up` event came from our prelaunch test on November 14. After excluding it, GA4 recorded zero attributed signups. During the run, GA4 tracked password signups through the main signup flow. It did not track the in-app invitation signup sheet. Tracking for new Google and Discord accounts started on November 26.
+
+The GA4 reports cover the full calendar dates November 14 to 21, including team test activity. Meta scheduled the ad from noon to noon EST.
 
 ## Full-day delivery evidence
 
@@ -30,3 +33,6 @@ The November 15 report covers one full day in New York time.
 - [Approval and start-of-delivery history](screenshots/03-meta-review-history.png)
 - [GA4 prelaunch campaign tag](analytics/01-ga4-paid-campaign.jpg)
 - [GA4 prelaunch test signup](analytics/02-ga4-realtime-signup.jpg)
+- [GA4 campaign totals and traffic source](analytics/03-ga4-campaign-totals-nov14-21.png)
+- [GA4 signup events by date](analytics/04-ga4-campaign-daily-nov14-21.png)
+- [GA4 exports](analytics/README.md)
