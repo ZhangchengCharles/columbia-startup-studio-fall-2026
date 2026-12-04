@@ -13,13 +13,13 @@ The [RICE spreadsheet](backlog-rice.xlsx) uses the [Class 10 scales](https://git
 | 3 | Make the ad more lively | 8 | 2 | 50% | 3 | 2.67 |
 | 4 | Share ads in forums and group chats | 8 | 1 | 50% | 2 | 2.00 |
 | 5 | Add invite prompts after signup, periodic app prompts, email reminders, and invite tokens | 8 | 3 | 50% | 8 | 1.50 |
-| 6 | Make the game interface more vibrant | 5 | 2 | 50% | 5 | 1.00 |
-| 7 | Promote CallIt with campus posters and at events | 3 | 2 | 50% | 3 | 1.00 |
+| 6 | Publish on the Apple App Store | 8 | 3 | 80% | 13 | 1.48 |
+| 7 | Make the game interface more vibrant | 5 | 2 | 50% | 5 | 1.00 |
 
 ## What You're Not Building (shortly) and Why
 
 - **Correct-pick animation and game tokens.** Start with the game interface. Define how players earn and use tokens before adding them.
-- **Apple App Store release.** Improve the web experience for joining a group first.
+- **Campus posters and event promotion.** Test outreach in forums and group chats first.
 - **iPhone widgets and deeper WhatsApp and iMessage integrations.** See how groups use the existing invite link before investing in platform-specific features.
   These are cool things worth working on after the more prioritized tasks are done.
 
