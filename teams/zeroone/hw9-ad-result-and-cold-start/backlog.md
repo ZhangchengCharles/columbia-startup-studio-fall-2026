@@ -4,7 +4,7 @@
 
 In usability tests, participants had trouble finding New call and understanding required fields and who would publish their suggestions. We made New call more prominent and clarified the form and publication message. We apply the same visibility principle to Invite Friends.
 
-The [RICE spreadsheet](backlog-rice.xlsx) uses the [Class 10 scales](https://github.com/kenxle/columbia-startup-studio-fall-2026/blob/main/classes/20261113_c10w10_fri_cold-start/class-10-slides.pdf#page=26). Scores use relative estimates for the next release.
+We calculated the RICE scores in a spreadsheet using the [Class 10 scales](https://github.com/kenxle/columbia-startup-studio-fall-2026/blob/main/classes/20261113_c10w10_fri_cold-start/class-10-slides.pdf#page=26). Scores use relative estimates for the next release.
 
 | Rank | Item | Reach | Impact | Confidence | Effort | RICE |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: |
