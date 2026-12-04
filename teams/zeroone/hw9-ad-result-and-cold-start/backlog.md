@@ -10,7 +10,7 @@ The [RICE spreadsheet](backlog-rice.xlsx) uses the [Class 10 scales](https://git
 | ---: | --- | ---: | ---: | ---: | ---: | ---: |
 | ★ 1 | Make Invite Friends easy to find | 8 | 3 | 80% | 2 | 9.60 |
 | 2 | Add a guest Live Room to the app and feature it in promotions | 13 | 3 | 80% | 8 | 3.90 |
-| 3 | Make the ad more lively | 8 | 2 | 50% | 3 | 2.67 |
+| 3 | Make the ad post more lively | 8 | 2 | 50% | 3 | 2.67 |
 | 4 | Share ads in forums and group chats | 8 | 1 | 50% | 2 | 2.00 |
 | 5 | Add invite prompts after signup, periodic app prompts, email reminders, and invite tokens | 8 | 3 | 50% | 8 | 1.50 |
 | 6 | Publish on the Apple App Store | 8 | 3 | 80% | 13 | 1.48 |
@@ -25,5 +25,5 @@ The [RICE spreadsheet](backlog-rice.xlsx) uses the [Class 10 scales](https://git
 
 ## Bonus
 
-- **Make the ad more lively.** AI can draft alternative openings and storyboard versions.
+- **Make the ad post more lively.** AI can draft alternative openings and storyboard versions.
 - **Make the game interface more vibrant.** AI can sketch visual variations for the team to review.
